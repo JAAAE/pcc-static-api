@@ -1,5 +1,36 @@
 {
-  "generated_at": null,
-  "total_dates": 0,
-  "dates": []
+  "generated_at": "2026-12-02T22:20:46+08:00",
+  "total_dates": 5,
+  "dates": [
+    {
+      "date": "20261202",
+      "total": 1018,
+      "source": "openfun",
+      "url": "api/listbydate/20261202.json"
+    },
+    {
+      "date": "20261201",
+      "total": 803,
+      "source": "openfun",
+      "url": "api/listbydate/20261201.json"
+    },
+    {
+      "date": "20261130",
+      "total": 669,
+      "source": "openfun",
+      "url": "api/listbydate/20261130.json"
+    },
+    {
+      "date": "20261127",
+      "total": 793,
+      "source": "openfun",
+      "url": "api/listbydate/20261127.json"
+    },
+    {
+      "date": "20261126",
+      "total": 832,
+      "source": "openfun",
+      "url": "api/listbydate/20261126.json"
+    }
+  ]
 }
