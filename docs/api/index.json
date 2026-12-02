@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T22:42:36+08:00",
-  "total_dates": 5,
+  "generated_at": "2026-12-02T22:47:22+08:00",
+  "total_dates": 50,
   "dates": [
     {
       "date": "20261202",
@@ -31,6 +31,276 @@
       "total": 831,
       "source": "pcc_direct",
       "url": "api/listbydate/20261126.json"
+    },
+    {
+      "date": "20261125",
+      "total": 866,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261125.json"
+    },
+    {
+      "date": "20261124",
+      "total": 690,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261124.json"
+    },
+    {
+      "date": "20261123",
+      "total": 674,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261123.json"
+    },
+    {
+      "date": "20261120",
+      "total": 742,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261120.json"
+    },
+    {
+      "date": "20261119",
+      "total": 747,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261119.json"
+    },
+    {
+      "date": "20261118",
+      "total": 711,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261118.json"
+    },
+    {
+      "date": "20261117",
+      "total": 617,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261117.json"
+    },
+    {
+      "date": "20261116",
+      "total": 604,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261116.json"
+    },
+    {
+      "date": "20261113",
+      "total": 682,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261113.json"
+    },
+    {
+      "date": "20261112",
+      "total": 699,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261112.json"
+    },
+    {
+      "date": "20261111",
+      "total": 735,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261111.json"
+    },
+    {
+      "date": "20261110",
+      "total": 638,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261110.json"
+    },
+    {
+      "date": "20261109",
+      "total": 541,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261109.json"
+    },
+    {
+      "date": "20261106",
+      "total": 692,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261106.json"
+    },
+    {
+      "date": "20261105",
+      "total": 675,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261105.json"
+    },
+    {
+      "date": "20261104",
+      "total": 729,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261104.json"
+    },
+    {
+      "date": "20261103",
+      "total": 591,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261103.json"
+    },
+    {
+      "date": "20261102",
+      "total": 627,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261102.json"
+    },
+    {
+      "date": "20261030",
+      "total": 796,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261030.json"
+    },
+    {
+      "date": "20261029",
+      "total": 822,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261029.json"
+    },
+    {
+      "date": "20261028",
+      "total": 828,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261028.json"
+    },
+    {
+      "date": "20261027",
+      "total": 198,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261027.json"
+    },
+    {
+      "date": "20261026",
+      "total": 0,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261026.json"
+    },
+    {
+      "date": "20261023",
+      "total": 542,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261023.json"
+    },
+    {
+      "date": "20261022",
+      "total": 681,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261022.json"
+    },
+    {
+      "date": "20261021",
+      "total": 648,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261021.json"
+    },
+    {
+      "date": "20261020",
+      "total": 554,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261020.json"
+    },
+    {
+      "date": "20261019",
+      "total": 562,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261019.json"
+    },
+    {
+      "date": "20261016",
+      "total": 650,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261016.json"
+    },
+    {
+      "date": "20261015",
+      "total": 640,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261015.json"
+    },
+    {
+      "date": "20261014",
+      "total": 752,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261014.json"
+    },
+    {
+      "date": "20261013",
+      "total": 631,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261013.json"
+    },
+    {
+      "date": "20261012",
+      "total": 687,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261012.json"
+    },
+    {
+      "date": "20261009",
+      "total": 0,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261009.json"
+    },
+    {
+      "date": "20261008",
+      "total": 718,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261008.json"
+    },
+    {
+      "date": "20261007",
+      "total": 681,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261007.json"
+    },
+    {
+      "date": "20261006",
+      "total": 580,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261006.json"
+    },
+    {
+      "date": "20261005",
+      "total": 608,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261005.json"
+    },
+    {
+      "date": "20261002",
+      "total": 739,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261002.json"
+    },
+    {
+      "date": "20261001",
+      "total": 786,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261001.json"
+    },
+    {
+      "date": "20260930",
+      "total": 675,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20260930.json"
+    },
+    {
+      "date": "20260929",
+      "total": 718,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20260929.json"
+    },
+    {
+      "date": "20260928",
+      "total": 0,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20260928.json"
+    },
+    {
+      "date": "20260925",
+      "total": 0,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20260925.json"
+    },
+    {
+      "date": "20260924",
+      "total": 726,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20260924.json"
     }
   ]
 }
