@@ -54,7 +54,7 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run unit tests
-        run: pytest -v
+        run: python -m pytest -v
 
       - name: Build static JSON API
         env:
