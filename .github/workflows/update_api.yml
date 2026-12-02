@@ -59,8 +59,7 @@ jobs:
       - name: Build static JSON API
         env:
           PYTHONUNBUFFERED: '1'
-          DATA_SOURCE: ${{ vars.DATA_SOURCE || 'openfun' }}
-          FALLBACK_DATA_SOURCE: ${{ vars.FALLBACK_DATA_SOURCE || '' }}
+          DATA_SOURCE: ${{ vars.DATA_SOURCE || 'pcc_direct' }}
           SYNC_KEYWORDS: ${{ vars.SYNC_KEYWORDS || '' }}
           FETCH_DETAILS: ${{ inputs.fetch_details && 'true' || vars.FETCH_DETAILS || '' }}
         run: |

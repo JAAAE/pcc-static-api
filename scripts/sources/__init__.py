@@ -1,12 +1,11 @@
 from .base import ProcurementSource
 from .factory import create_source, get_sources_chain
-from .openfun import OpenFunSource
-from .pcc_direct import PccDirectSource
+from .pcc_direct import PccBlockedError, PccDirectSource
 
 __all__ = [
     "ProcurementSource",
-    "OpenFunSource",
     "PccDirectSource",
+    "PccBlockedError",
     "create_source",
     "get_sources_chain",
 ]

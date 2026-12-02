@@ -1,41 +1,30 @@
 from __future__ import annotations
 
 from .base import ProcurementSource
-from .openfun import OpenFunSource
 from .pcc_direct import PccDirectSource
 
 
 def create_source(
-    name: str,
-    openfun_base_url: str = "https://pcc-api.openfun.app",
-    delay_min: float = 0.3,
-    delay_max: float = 0.8,
+    name: str = "pcc_direct",
+    delay_min: float = 1.0,
+    delay_max: float = 2.0,
 ) -> ProcurementSource:
     normalized = name.strip().lower()
-    if normalized == "openfun":
-        return OpenFunSource(
-            base_url=openfun_base_url,
-            delay_min=delay_min,
-            delay_max=delay_max,
-        )
-    if normalized == "pcc_direct":
-        return PccDirectSource()
-    raise ValueError(f"不支援的資料源 DATA_SOURCE={name!r}，可用值：openfun, pcc_direct")
+    if normalized in {"pcc_direct", "pcc"}:
+        return PccDirectSource(delay_min=delay_min, delay_max=delay_max)
+    raise ValueError(f"不支援的資料源 DATA_SOURCE={name!r}，可用值：pcc_direct")
 
 
 def get_sources_chain(
-    primary: str = "openfun",
+    primary: str = "pcc_direct",
     fallback: str = "",
-    openfun_base_url: str = "https://pcc-api.openfun.app",
-    delay_min: float = 0.3,
-    delay_max: float = 0.8,
+    delay_min: float = 1.0,
+    delay_max: float = 2.0,
 ) -> list[ProcurementSource]:
     chain: list[ProcurementSource] = [
-        create_source(primary, openfun_base_url=openfun_base_url, delay_min=delay_min, delay_max=delay_max)
+        create_source(primary, delay_min=delay_min, delay_max=delay_max)
     ]
     fb = fallback.strip().lower()
     if fb and fb != primary.strip().lower():
-        chain.append(
-            create_source(fb, openfun_base_url=openfun_base_url, delay_min=delay_min, delay_max=delay_max)
-        )
+        chain.append(create_source(fb, delay_min=delay_min, delay_max=delay_max))
     return chain

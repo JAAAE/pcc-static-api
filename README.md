@@ -1,39 +1,34 @@
-# PCC Static JSON API（GitHub Actions + GitHub Pages 零成本方案）
+# PCC Static JSON API（100% 自建直爬 `web.pcc.gov.tw` ＋ GitHub Pages 靜態 API）
 
-這是一套 **100% 託管在 GitHub** 的政府電子採購網靜態 JSON API 專案（做法 A + 路線 3 可抽換資料源架構），不需要租任何伺服器、沒有免費方案休眠問題：
+這是一套**完全不依賴第三方 API（如 `pcc-api.openfun.app`）**、100% 自建的政府電子採購網資料爬蟲與靜態 JSON API：
 
 ```text
-可抽換上游資料源 (ProcurementSource)
-  ├─ [目前預設] OpenFunSource  ──▶ https://pcc-api.openfun.app
-  └─ [未來備援] PccDirectSource ─▶ https://web.pcc.gov.tw
+政府電子採購網 (https://web.pcc.gov.tw/)
+  ├─ 刊登公報每日清單：/prkms/tender/common/noticeDate/readPublish
+  ├─ 不刊公報每日清單：/prkms/tender/common/noticeDate/readUnPublish
+  └─ 標案明細頁面解析：redirectPublic / urlSelector
         │
         ▼  GitHub Actions（每個工作日 20:10 自動執行 scripts/build_api.py）
-  產生靜態 JSON 並提交至 docs/api/
+  自行解析 HTML 並產生結構化靜態 JSON ──▶ docs/api/
         │
-        ▼  GitHub Pages（免費全球 CDN，HTTPS，支援 CORS）
+        ▼  GitHub Pages（免費全球 CDN、HTTPS、支援 CORS）
   提供對外 JSON API 網址 + 網頁資料瀏覽器（docs/index.html）
 ```
 
+> 爬蟲端點與 HTML 解析設計參考自開源專案 [ronnywang/pcc.g0v.ronny.tw](https://github.com/ronnywang/pcc.g0v.ronny.tw)，以純 Python（`requests` + `BeautifulSoup`）重新實作，不呼叫任何第三方 API。
+
 ---
 
-## 3 步驟部署到你自己的 GitHub
+## 3 步驟上線使用
 
-1. **在 GitHub 建立一個新的公開儲存庫**（例如 `pcc-static-api`，不要勾選初始化 README）。
-2. **將本專案推上去**：
-
-   ```powershell
-   cd C:\Users\User\.gemini\antigravity\scratch\pcc-static-api
-   git remote add origin https://github.com/<你的帳號>/pcc-static-api.git
-   git push -u origin main
-   ```
-
-3. **開啟 GitHub Pages 與手動試跑一次**：
-   - 到 Repo 的 **Settings → Pages**：
-     - **Source** 選 `Deploy from a branch`
-     - **Branch** 選 `main`，資料夾選 `/docs`，按 **Save**
-   - 到 Repo 的 **Actions → Update Static PCC JSON API → Run workflow** 手動觸發第一次資料建置。
-   - 完成後打開你的專屬 API 首頁與瀏覽器：
-     `https://<你的帳號>.github.io/pcc-static-api/`
+1. **將專案推送到 GitHub**（已完成可略過）。
+2. **開啟 GitHub Pages**：
+   - 到 Repo 的 **Settings → Pages**
+   - **Source** 選 `Deploy from a branch`，**Branch** 選 `main`、資料夾選 `/docs`，按 **Save**。
+3. **執行爬蟲產出資料**：
+   - 到 Repo 的 **Actions → Update Static PCC JSON API → Run workflow**
+   - 若要重新用直爬程式覆蓋舊資料，勾選 `force: true` 再按 **Run workflow**。
+   - 完成後打開 `https://<你的帳號>.github.io/pcc-static-api/` 即可瀏覽。
 
 ---
 
@@ -64,26 +59,31 @@ curl "https://<你的帳號>.github.io/pcc-static-api/api/listbydate/20261202.js
 | 變數名稱 | 說明 | 預設值 |
 |---|---|---|
 | `SYNC_KEYWORDS` | 只保留標題包含指定關鍵字的標案（逗號分隔，例如 `測繪,空間資訊,光達,點雲`；留空表示收錄當日所有決標公告） | 空 |
-| `FETCH_DETAILS` | 是否於建置 JSON 時一併抓明細並補上 `unit_name`、`region`、`price`（設 `SYNC_KEYWORDS` 時會自動開啟；全量不建議開以免請求過多） | 依 `SYNC_KEYWORDS` 自動決定 |
-| `DATA_SOURCE` | 主資料源（`openfun` 或 `pcc_direct`） | `openfun` |
-| `FALLBACK_DATA_SOURCE` | 備援資料源（主資料源失敗時自動切換） | 空 |
+| `FETCH_DETAILS` | 是否於建置 JSON 時一併抓明細頁並補上 `unit_id`、`region`、`price`（設 `SYNC_KEYWORDS` 時會自動開啟；全量每日數百上千筆建議維持關閉以免請求過多觸發官方限流） | 依 `SYNC_KEYWORDS` 自動決定 |
 
 ---
 
-## 如何讓 `daily_bid` 改用這個 GitHub API？
+## 注意事項
 
-只需要將 `daily_bid/crawler.py` 的 `fetch_data_for_date()` 網址改成你自己的 GitHub Pages 網址（例如）：
+- 本爬蟲嚴格遵守「禮貌間隔（`1.0～2.0` 秒隨機延遲）」且**不包含任何破解或繞過驗證碼機制**。
+- 若抓取明細頁時觸發政府採購網的流量防護（例如 `Web Page Blocked` 或驗證頁面），程式會立即停止抓取後續明細，但仍會安全保留已取得的每日清單與標案原始連結（`url`）。
+
+---
+
+## 如何讓 `daily_bid` 改用這套自建 API？
+
+在 `daily_bid/crawler.py` 中，將原本呼叫第三方 API 的網址改為你自己的 GitHub Pages 網址即可：
 
 ```python
 url = f"https://<你的帳號>.github.io/pcc-static-api/api/listbydate/{date}.json"
 ```
 
-因為輸出結構保留了 `records`、`brief.type`、`brief.title` 與 `tender_api_url`（若開啟 `FETCH_DETAILS=true` 還直接內含 `unit_name`、`region`、`price`、`url`），下游幾乎不用大幅修改即可對接。
-
 ---
 
-## 未來如何切換成直爬 `web.pcc.gov.tw`？（路線 3 優勢）
+## 本機開發與測試
 
-1. 實作 `scripts/sources/pcc_direct.py` 中的 `list_by_date()` 與 `get_tender_detail()`。
-2. 到 GitHub Repo Variables 將 `DATA_SOURCE` 改為 `pcc_direct`（並可設 `FALLBACK_DATA_SOURCE=openfun`）。
-3. 下游呼叫 `https://<你的帳號>.github.io/pcc-static-api/api/...` 的所有程式**一行都不用改**。
+```bash
+pip install -r requirements.txt
+python -m pytest -v
+python scripts/build_api.py --date 20261201 --keywords 測繪 --fetch-details --force
+```

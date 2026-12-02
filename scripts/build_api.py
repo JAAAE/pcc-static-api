@@ -14,7 +14,7 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from scripts.config import extract_price, extract_region, parse_date_yyyymmdd
-from scripts.sources import ProcurementSource, get_sources_chain
+from scripts.sources import PccBlockedError, ProcurementSource, get_sources_chain
 
 logging.basicConfig(
     level=logging.INFO,
@@ -37,8 +37,9 @@ def extract_detail_fields(
     detail_payload: dict[str, Any] | None,
     preferred_type: str = "決標公告",
 ) -> dict[str, Any]:
-    """Extract normalized unit_name, place, region, price, and url from detail payload."""
+    """Extract normalized unit_id, unit_name, place, region, price, and url from detail payload."""
     result: dict[str, Any] = {
+        "unit_id": "",
         "unit_name": "",
         "place": "",
         "region": "其他",
@@ -62,6 +63,7 @@ def extract_detail_fields(
         target_block = blocks[0]
 
     detail = target_block.get("detail") or {}
+    unit_id = str(detail.get("機關資料:機關代碼") or detail_payload.get("unit_id") or "").strip()
     unit_name = str(detail.get("機關資料:機關名稱") or detail_payload.get("unit_name") or "").strip()
     address = str(detail.get("機關資料:機關地址") or "").strip()
     place, region = extract_region(address)
@@ -70,6 +72,7 @@ def extract_detail_fields(
 
     result.update(
         {
+            "unit_id": unit_id,
             "unit_name": unit_name,
             "place": place,
             "region": region,
@@ -106,6 +109,8 @@ def _fetch_detail_with_fallback(
             payload = src.get_tender_detail(unit_id, job_number, tender_api_url=tender_api_url)
             if payload is not None:
                 return payload
+        except PccBlockedError:
+            raise
         except Exception as exc:
             logger.warning("資料源 %s 抓取明細 (%s/%s) 失敗: %s", src.name, unit_id, job_number, exc)
     return None
@@ -157,40 +162,53 @@ def build_date_json(
         filtered.append(rec)
 
     records_out: list[dict[str, Any]] = []
+    detail_blocked = False
     for rec in filtered:
         brief = rec.get("brief") or {}
         unit_id = str(rec.get("unit_id") or "")
         job_number = str(rec.get("job_number") or "")
         award_type = str(brief.get("type") or "")
         unit_name = str(rec.get("unit_name") or "")
+        default_url = str(rec.get("url") or "")
         tender_api_url = str(rec.get("tender_api_url") or "")
 
         extracted = {
+            "unit_id": unit_id,
             "unit_name": unit_name,
             "place": "",
             "region": "其他",
             "price": 0.0,
-            "url": "",
+            "url": default_url,
         }
-        if fetch_details and unit_id and job_number:
-            detail_payload = _fetch_detail_with_fallback(
-                unit_id,
-                job_number,
-                sources,
-                tender_api_url=tender_api_url or None,
-            )
+        if fetch_details and not detail_blocked and (tender_api_url or (unit_id and job_number)):
+            try:
+                detail_payload = _fetch_detail_with_fallback(
+                    unit_id,
+                    job_number,
+                    sources,
+                    tender_api_url=tender_api_url or None,
+                )
+            except PccBlockedError as exc:
+                logger.warning("明細抓取觸發官方阻擋或驗證（%s），停止後續明細抓取並保留已收錄清單", exc)
+                detail_blocked = True
+                detail_payload = None
+
             if detail_payload is not None:
-                extracted = extract_detail_fields(
+                parsed = extract_detail_fields(
                     detail_payload,
                     preferred_type=award_type or "決標公告",
                 )
-                if not extracted["unit_name"] and unit_name:
-                    extracted["unit_name"] = unit_name
+                extracted["unit_id"] = parsed["unit_id"] or unit_id
+                extracted["unit_name"] = parsed["unit_name"] or unit_name
+                extracted["place"] = parsed["place"]
+                extracted["region"] = parsed["region"]
+                extracted["price"] = parsed["price"]
+                extracted["url"] = parsed["url"] or default_url
 
         records_out.append(
             {
                 "date": normalized_date,
-                "unit_id": unit_id,
+                "unit_id": extracted["unit_id"],
                 "job_number": job_number,
                 "unit_name": extracted["unit_name"],
                 "place": extracted["place"],
@@ -309,14 +327,14 @@ def _parse_bool_env(name: str) -> bool | None:
 
 
 def main(argv: list[str] | None = None) -> int:
-    parser = argparse.ArgumentParser(description="Build static JSON API files for GitHub Pages")
+    parser = argparse.ArgumentParser(description="Build static JSON API files directly from web.pcc.gov.tw")
     parser.add_argument("--out-dir", default="docs/api", help="Output directory (default: docs/api)")
     parser.add_argument("--date", default="", help="Sync single date (YYYYMMDD)")
     parser.add_argument("--days", type=int, default=5, help="Sync recent N weekdays (default: 5)")
     parser.add_argument(
         "--source",
-        default=os.getenv("DATA_SOURCE", "openfun"),
-        help="Primary data source (openfun / pcc_direct)",
+        default=os.getenv("DATA_SOURCE", "pcc_direct"),
+        help="Primary data source (default: pcc_direct)",
     )
     parser.add_argument(
         "--fallback-source",
@@ -330,11 +348,11 @@ def main(argv: list[str] | None = None) -> int:
     )
     parser.add_argument("--all-types", action="store_true", help="Include non-award announcements")
     detail_group = parser.add_mutually_exclusive_group()
-    detail_group.add_argument("--fetch-details", action="store_true", help="Fetch detail JSON per tender")
-    detail_group.add_argument("--no-details", action="store_true", help="Skip fetching detail JSON")
+    detail_group.add_argument("--fetch-details", action="store_true", help="Fetch detail HTML per tender")
+    detail_group.add_argument("--no-details", action="store_true", help="Skip fetching detail HTML")
     parser.add_argument("--force", action="store_true", help="Overwrite existing date JSON files")
-    parser.add_argument("--delay-min", type=float, default=0.3, help="Min request delay in seconds")
-    parser.add_argument("--delay-max", type=float, default=0.8, help="Max request delay in seconds")
+    parser.add_argument("--delay-min", type=float, default=1.0, help="Min request delay in seconds")
+    parser.add_argument("--delay-max", type=float, default=2.0, help="Max request delay in seconds")
 
     args = parser.parse_args(argv)
     keywords = [k.strip() for k in args.keywords.split(",") if k.strip()]
