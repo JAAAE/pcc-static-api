@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PCC Static JSON API Explorer</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans TC", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 24px 16px 48px;
+    }
+    header {
+      margin-bottom: 24px;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.75rem;
+    }
+    .subtitle {
+      color: var(--muted);
+      margin: 0;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 18px;
+      margin-bottom: 18px;
+    }
+    .kpi-label {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .kpi-value {
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+    h2 {
+      font-size: 1.1rem;
+      margin: 0 0 12px;
+    }
+    .endpoint-list {
+      display: grid;
+      gap: 8px;
+    }
+    .endpoint-item {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: var(--accent-soft);
+      border: 1px solid #dbeafe;
+      border-radius: 8px;
+      padding: 8px 12px;
+    }
+    .endpoint-item code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9rem;
+      word-break: break-all;
+    }
+    button.copy-btn {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      padding: 5px 10px;
+      cursor: pointer;
+      font-size: 0.82rem;
+    }
+    button.copy-btn:hover { opacity: 0.9; }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    select, input[type="text"] {
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.95rem;
+      background: #fff;
+    }
+    input[type="text"] { flex: 1; min-width: 220px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 8px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      color: var(--muted);
+      font-weight: 600;
+      background: #f1f5f9;
+    }
+    .table-wrap {
+      overflow-x: auto;
+    }
+    .empty-msg {
+      padding: 20px;
+      text-align: center;
+      color: var(--muted);
+      background: #f8fafc;
+      border-radius: 8px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>政府電子採購網靜態 JSON API</h1>
+      <p class="subtitle">由 GitHub Actions 定時產出並透過 GitHub Pages 提供的免費唯讀 JSON API（路線 3 可抽換資料源架構）</p>
+    </header>
+
+    <div class="grid-3">
+      <div class="card">
+        <div class="kpi-label">收錄工作日天數</div>
+        <div class="kpi-value" id="kpi-dates">-</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">總標案筆數</div>
+        <div class="kpi-value" id="kpi-records">-</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">最新資料日期</div>
+        <div class="kpi-value" id="kpi-latest">-</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>API 端點網址</h2>
+      <div class="endpoint-list" id="endpoint-list"></div>
+    </div>
+
+    <div class="card">
+      <h2>資料瀏覽器</h2>
+      <div class="controls">
+        <select id="date-select" aria-label="選擇日期"></select>
+        <input id="search-input" type="text" placeholder="搜尋標案名稱或機關名稱..." />
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>日期</th>
+              <th>類型</th>
+              <th>標案名稱</th>
+              <th>機關</th>
+              <th>區域</th>
+              <th>金額</th>
+              <th>連結</th>
+            </tr>
+          </thead>
+          <tbody id="records-body"></tbody>
+        </table>
+      </div>
+      <div id="empty-state" class="empty-msg" style="display:none;"></div>
+    </div>
+  </div>
+
+  <script>
+    const baseHref = window.location.href.replace(/index\.html$/, "").replace(/\/$/, "");
+    const endpoints = [
+      { label: "最新一日標案", path: "/api/latest.json" },
+      { label: "可查詢日期索引", path: "/api/index.json" },
+      { label: "整體統計摘要", path: "/api/stats.json" },
+      { label: "指定日期清單", path: "/api/listbydate/YYYYMMDD.json" }
+    ];
+
+    const endpointListEl = document.getElementById("endpoint-list");
+    endpoints.forEach((ep) => {
+      const fullUrl = baseHref + ep.path;
+      const row = document.createElement("div");
+      row.className = "endpoint-item";
+
+      const left = document.createElement("div");
+      const title = document.createElement("strong");
+      title.textContent = ep.label + "：";
+      const code = document.createElement("code");
+      code.textContent = fullUrl;
+      left.appendChild(title);
+      left.appendChild(code);
+
+      const btn = document.createElement("button");
+      btn.className = "copy-btn";
+      btn.textContent = "複製網址";
+      btn.addEventListener("click", async () => {
+        try {
+          await navigator.clipboard.writeText(fullUrl);
+          btn.textContent = "已複製";
+          setTimeout(() => (btn.textContent = "複製網址"), 1500);
+        } catch {
+          btn.textContent = "請手動複製";
+        }
+      });
+
+      row.appendChild(left);
+      row.appendChild(btn);
+      endpointListEl.appendChild(row);
+    });
+
+    let currentRecords = [];
+
+    function showEmpty(msg) {
+      const el = document.getElementById("empty-state");
+      el.textContent = msg;
+      el.style.display = "block";
+    }
+
+    function hideEmpty() {
+      document.getElementById("empty-state").style.display = "none";
+    }
+
+    function renderTable() {
+      const query = document.getElementById("search-input").value.trim().toLowerCase();
+      const tbody = document.getElementById("records-body");
+      tbody.innerHTML = "";
+
+      const filtered = currentRecords.filter((rec) => {
+        if (!query) return true;
+        const title = String((rec.brief && rec.brief.title) || "").toLowerCase();
+        const unit = String(rec.unit_name || "").toLowerCase();
+        return title.includes(query) || unit.includes(query);
+      });
+
+      if (filtered.length === 0) {
+        showEmpty(currentRecords.length === 0
+          ? "目前尚未產生標案資料，請先於 GitHub Actions 手動執行「Update Static PCC JSON API」或等待排程執行。"
+          : "找不到符合搜尋條件的標案。");
+        return;
+      }
+
+      hideEmpty();
+      filtered.slice(0, 200).forEach((rec) => {
+        const tr = document.createElement("tr");
+        const priceNum = Number(rec.price || 0);
+        const cells = [
+          rec.date || "",
+          (rec.brief && rec.brief.type) || "",
+          (rec.brief && rec.brief.title) || "",
+          rec.unit_name || rec.unit_id || "",
+          rec.region || "其他",
+          priceNum > 0 ? priceNum.toLocaleString("zh-TW") : "-"
+        ];
+        cells.forEach((val) => {
+          const td = document.createElement("td");
+          td.textContent = val;
+          tr.appendChild(td);
+        });
+
+        const linkTd = document.createElement("td");
+        const targetUrl = rec.url || rec.tender_api_url || "";
+        if (targetUrl) {
+          const a = document.createElement("a");
+          a.href = targetUrl;
+          a.target = "_blank";
+          a.rel = "noopener noreferrer";
+          a.textContent = "檢視";
+          linkTd.appendChild(a);
+        } else {
+          linkTd.textContent = "-";
+        }
+        tr.appendChild(linkTd);
+        tbody.appendChild(tr);
+      });
+    }
+
+    async function loadDateFile(dateStr) {
+      const path = dateStr ? `./api/listbydate/${dateStr}.json` : "./api/latest.json";
+      const resp = await fetch(path);
+      if (!resp.ok) throw new Error("Failed to load " + path);
+      const data = await resp.json();
+      currentRecords = data.records || [];
+      renderTable();
+    }
+
+    async function init() {
+      try {
+        const [statsResp, indexResp] = await Promise.all([
+          fetch("./api/stats.json"),
+          fetch("./api/index.json")
+        ]);
+        const stats = await statsResp.json();
+        const indexData = await indexResp.json();
+
+        document.getElementById("kpi-dates").textContent = String(stats.total_dates ?? 0);
+        document.getElementById("kpi-records").textContent = Number(stats.total_records ?? 0).toLocaleString("zh-TW");
+        document.getElementById("kpi-latest").textContent = stats.max_date || "尚未同步";
+
+        const select = document.getElementById("date-select");
+        select.innerHTML = "";
+        const dates = indexData.dates || [];
+        if (dates.length === 0) {
+          const opt = document.createElement("option");
+          opt.value = "";
+          opt.textContent = "尚無已同步日期";
+          select.appendChild(opt);
+          currentRecords = [];
+          renderTable();
+          return;
+        }
+
+        dates.forEach((item) => {
+          const opt = document.createElement("option");
+          opt.value = item.date;
+          opt.textContent = `${item.date}（${item.total} 筆）`;
+          select.appendChild(opt);
+        });
+
+        select.addEventListener("change", (e) => loadDateFile(e.target.value));
+        await loadDateFile(dates[0].date);
+      } catch (err) {
+        showEmpty("載入 API 資料失敗：" + err.message);
+      }
+    }
+
+    document.getElementById("search-input").addEventListener("input", renderTable);
+    init();
+  </script>
+</body>
+</html>

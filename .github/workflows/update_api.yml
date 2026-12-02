@@ -1,0 +1,97 @@
+name: Update Static PCC JSON API
+
+on:
+  schedule:
+    # 每週一至週五台灣時間晚上 20:10 自動執行 (UTC 12:10)
+    - cron: '10 12 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      date:
+        description: '指定單一日期 (YYYYMMDD，留空則補齊最近工作日)'
+        required: false
+        default: ''
+      days:
+        description: '同步最近 N 個工作日'
+        required: false
+        default: '5'
+      force:
+        description: '強制覆寫已存在的日期檔案'
+        type: boolean
+        required: false
+        default: false
+      fetch_details:
+        description: '強制一併抓取各標案明細（注意：全台灣全量標案可能耗時較久）'
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-static-pcc-api
+  cancel-in-progress: false
+
+jobs:
+  build_and_publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run unit tests
+        run: pytest -v
+
+      - name: Build static JSON API
+        env:
+          PYTHONUNBUFFERED: '1'
+          DATA_SOURCE: ${{ vars.DATA_SOURCE || 'openfun' }}
+          FALLBACK_DATA_SOURCE: ${{ vars.FALLBACK_DATA_SOURCE || '' }}
+          SYNC_KEYWORDS: ${{ vars.SYNC_KEYWORDS || '' }}
+          FETCH_DETAILS: ${{ inputs.fetch_details && 'true' || vars.FETCH_DETAILS || '' }}
+        run: |
+          ARGS="--out-dir docs/api --days ${{ inputs.days || '5' }}"
+          if [ -n "${{ inputs.date }}" ]; then
+            ARGS="$ARGS --date ${{ inputs.date }}"
+          fi
+          if [ "${{ inputs.force }}" = "true" ]; then
+            ARGS="$ARGS --force"
+          fi
+          if [ "${{ inputs.fetch_details }}" = "true" ]; then
+            ARGS="$ARGS --fetch-details"
+          fi
+          python scripts/build_api.py $ARGS
+
+      - name: Commit and Push API JSON
+        env:
+          TARGET_BRANCH: ${{ github.ref_name }}
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git config --local core.quotepath false
+
+          git add docs/api/
+
+          if git diff --cached --quiet; then
+            echo "No API changes detected. Skipping commit."
+          else
+            CURRENT_DATE=$(TZ="Asia/Taipei" date +'%Y-%m-%d %H:%M:%S')
+            git commit -m "Auto-update static PCC JSON API: ${CURRENT_DATE}"
+            git pull --rebase origin "$TARGET_BRANCH"
+            git push origin "$TARGET_BRANCH"
+            echo "Static JSON API updated and pushed!"
+          fi
