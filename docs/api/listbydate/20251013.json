@@ -1,0 +1,2031 @@
+{
+  "date": "20251013",
+  "generated_at": "2026-12-06T22:19:36+08:00",
+  "source": "pcc_direct",
+  "total": 119,
+  "records": [
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "Nsps114Y17",
+      "unit_name": "嘉義縣太保市南新國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2MzE%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "嘉義縣南新國小114學年度戶外教育勞務採購",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2MzE%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "1130923-1",
+      "unit_name": "苗栗縣立新港國民中小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIxNjg%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "113學年度影印機租賃(後續擴充)",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIxNjg%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "1140901",
+      "unit_name": "國立南投特殊教育學校",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTI0NDI%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "國立南投特殊教育學校自動消防幫浦配管改善工程案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTI0NDI%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "114-1001",
+      "unit_name": "新北市立大觀國民中學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2NTY%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "新北市115年中等學校運動會獎盃獎牌採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2NTY%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "114A02",
+      "unit_name": "臺中市太平區新平國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIxNDI%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "臺中市太平區新平國民小學114學年度六年級畢業紀念冊製作採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIxNDI%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "DFES-1140926",
+      "unit_name": "新北市新店區大豐國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIxODk%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114學年度2年級校外教學委託專業服務",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIxODk%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "1140917",
+      "unit_name": "花蓮縣立東里國民中學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2NTg%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "東里國中風雨球場新建工程水保計畫委託技術服務",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2NTg%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "1140908",
+      "unit_name": "臺中市立石岡國民中學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5MzA%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "2025年日本姊妹校鳥取縣三朝中學出訪活動採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5MzA%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "1140916-1",
+      "unit_name": "國立高雄師範大學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzNzA%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "藝創基地藝產班1樓多功能教室整修工程",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzNzA%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "113A069-A-01",
+      "unit_name": "雲林縣莿桐鄉公所",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzMDY%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "113年度莿桐鄉轄內道路排水改善工程-路面工程(第一次契約變更)",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzMDY%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "S114111",
+      "unit_name": "臺北市立聯合醫院",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyOTk%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "腦部撐開手術器械組1組",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyOTk%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "R114118E",
+      "unit_name": "臺北市立聯合醫院",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzMTk%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "長期照護個案管理平台後續功能增修暨維護委外服務案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzMTk%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "C114002",
+      "unit_name": "雲林縣虎尾鎮虎尾國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzNTc%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "雲林縣虎尾國民小學114學年度校外教學活動",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzNTc%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "S112-02-07-CCO-02",
+      "unit_name": "國立海洋科技博物館",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzNzY%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "潮境B到C區無障礙營造委託設計監造案第2次契約變更",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzNzY%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "114A62-2",
+      "unit_name": "基隆市七堵區堵南國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyOTY%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "堵南國民小學校舍污水納管工程(第二次變更設計)",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyOTY%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "F09-1140905-1",
+      "unit_name": "屏東縣立大同高級中學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwMTE%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114年屏東縣運暨公教聯合運動會服裝財物採購案增購298組(學生圓領短袖運動衫及帽子)",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwMTE%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "11428",
+      "unit_name": "臺中市南屯區公所",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwNzQ%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114年度臺中市南屯區寶山里重陽敬老禮品(沐浴禮盒)財物採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwNzQ%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "2J14A520001",
+      "unit_name": "桃園大眾捷運股份有限公司",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5MzI%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "辦公椅等14項家具採購",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5MzI%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "1140912",
+      "unit_name": "臺中市沙鹿區北勢國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5ODA%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114學年度學生游泳校外教學",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5ODA%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "11409151",
+      "unit_name": "苗栗縣苑裡鎮公所",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyNjc%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114年苑裡鎮山腳客家趕集及飲食文化計畫",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyNjc%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "1141000261",
+      "unit_name": "立法院",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTI0NTM%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "立法院「114年度維運監控中心暨駐點空間改善案」",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTI0NTM%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "mk114205",
+      "unit_name": "澎湖縣立馬公國民中學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTI0Nzg%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "馬公國中113年度改善偏遠地區及非山非市國民中小學師生宿舍計畫-設備採購",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTI0Nzg%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "11403-1",
+      "unit_name": "臺北市南港區公所",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwNzA%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114年機電、給排水及消防等設備日 常管理、操作、維護保養勞務採購第1次契約變更（後續擴充）",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwNzA%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "11420",
+      "unit_name": "臺北市政府公務人員訓練處",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyOTQ%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114年度B區地下1樓、1樓穿堂及3樓天花板等修繕工程委託設計監造服務案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyOTQ%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "C0405-11411",
+      "unit_name": "桃園市楊梅區富岡國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5OTE%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114年度活動中心表演舞台改善工程",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5OTE%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "1141003",
+      "unit_name": "屏東縣九如鄉公所",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5OTU%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "屏東縣九如鄉114年度至115年度公墓除草作業勞務採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5OTU%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "saps11406",
+      "unit_name": "金門縣金城鎮賢庵國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2Nzk%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "賢庵國小教學觸控螢幕採購(固定金額決標)",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2Nzk%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "1140909",
+      "unit_name": "屏東縣動物防疫所",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIxMjc%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114年度屏東縣乳牛冷烙印編號工作",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIxMjc%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "SCES1140905",
+      "unit_name": "新北市三重區三重國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyMDc%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114學年度六年級校外教學委託服務",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyMDc%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "C1140930",
+      "unit_name": "雲林縣土庫鎮宏崙國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE4NjU%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "宏崙國小114年度校園北面樹木移除計畫",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE4NjU%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "1140825-100500-04129",
+      "unit_name": "嘉藥學校財團法人嘉南藥理大學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIxNDA%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "校園無線網路",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIxNDA%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "114092622",
+      "unit_name": "交通部觀光署",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTI0MzE%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "2025洛杉磯時報美食展觀光攤位推廣活動",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTI0MzE%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "11419",
+      "unit_name": "臺北市中山區吉林國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE4Mjk%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114年度教室智慧大型觸控螢幕財物採購",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE4Mjk%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "114P24",
+      "unit_name": "臺中市立西苑高級中學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyNjE%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114學年度畢業紀念冊採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyNjE%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "Sju114014",
+      "unit_name": "聖約翰科技大學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5NTg%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "資管組-網路管理系統更新",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5NTg%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "CHH114181",
+      "unit_name": "衛生福利部彰化醫院",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE4MjI%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "臨購藥品Leqvio採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE4MjI%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "115AD003",
+      "unit_name": "環境部",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5MzY%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "115年度環境部會議系統設備維護暨直播視訊專業維運服務",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5MzY%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "mk114204",
+      "unit_name": "澎湖縣立馬公國民中學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzNjI%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "馬公國中113年度改善偏遠地區及非山非市國民中小學師生宿舍計畫-冷氣附加額外項目",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzNjI%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "PA2500198",
+      "unit_name": "國立臺灣大學醫學院附設醫院雲林分院",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzMjY%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "24小時心電圖記錄器及分析系統1套",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzMjY%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "4801400114",
+      "unit_name": "台灣電力股份有限公司台中供電區營運處",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE4ODY%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "115年台中供電區營運處轄區飲水機濾心更換保養及水質檢測一批",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE4ODY%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "1140923_Restroom",
+      "unit_name": "宜蘭縣頭城鎮頭城國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2NDg%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "C棟教學大樓老舊廁所整修工程規劃設計監造",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2NDg%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "Spainreception2025",
+      "unit_name": "駐外機構",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTI0ODI%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "駐西班牙代表處114年國慶酒會場地及餐飲",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTI0ODI%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "Sju114012",
+      "unit_name": "聖約翰科技大學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwMzA%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "營繕暨環安組-Adobe授權45人二年份",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwMzA%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "1140901YU",
+      "unit_name": "臺灣高等檢察署",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyNzI%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114年度第2次檢察長業務座談會場地、餐飲委外採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyNzI%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "11412",
+      "unit_name": "臺北市立大安國民中學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIxMjQ%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114學年度八年級校外教學參觀旅行活動",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIxMjQ%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "TW1141008",
+      "unit_name": "苗栗縣立頭屋國民中學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2OTQ%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "頭屋國中114-116年公立國民中小學老舊廁所整修工程計畫委託規劃設計監造案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2OTQ%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "Liren1141002",
+      "unit_name": "臺南市北區立人國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwMzc%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "臺南市政府教育局委託辦理【2025臺南市親子童樂會】勞務採購",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwMzc%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "D111012-1",
+      "unit_name": "臺中市政府文化局",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyMTc%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "「臺中市中山堂販賣部委託經營管理採購案」(後續擴充)",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyMTc%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "SMPS114B18",
+      "unit_name": "基隆市信義區深美國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2NzM%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114年度學生課桌修繕及更新設備採購",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2NzM%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "11405",
+      "unit_name": "臺中市烏日區九德國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE1ODk%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "臺中市烏日區九德國民小學114學年度乳品採購",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE1ODk%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "wenhua114007",
+      "unit_name": "新北市淡水區文化國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE1OTA%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "新北市114年度「新北市學習型城市百家終身學習商鋪計畫」採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE1OTA%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "lsps11405",
+      "unit_name": "嘉義縣竹崎鄉龍山國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyOTA%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "嘉義縣龍山國小114年資訊教學設備等財物採購",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyOTA%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "3-1130627-1",
+      "unit_name": "內政部移民署",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2NDA%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114至116年電腦設備暨相關軟硬體維護案第1次契約變更",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2NDA%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "11406C",
+      "unit_name": "新竹縣立仁愛國民中學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzNjg%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "新竹縣立仁愛國民中學球場圍牆增設網狀圍籬及修樹工程採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzNjg%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "1140901",
+      "unit_name": "苗栗縣竹南鎮海口國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2OTY%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "新設非營利幼兒園學齡前幼兒專用遊戲場",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2OTY%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "11401",
+      "unit_name": "彰化縣二林鎮香田國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5Nzg%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "香田國小英語國際村教學設備採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5Nzg%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "SMPS1140903",
+      "unit_name": "花蓮縣玉里鎮三民國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5ODg%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114年三民國小幼兒園防水隔熱工程",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5ODg%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "11437",
+      "unit_name": "桃園市龜山區公所",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzMDg%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "桃園市龜山區公所114年度社區發展工作幹部觀摩活動",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzMDg%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "LSPS11402",
+      "unit_name": "屏東縣崁頂鄉力社國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwODk%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "「屏東縣114年度建構志工、諮詢志工及推廣活動志工機構業務觀摩」參訪活動委託專業服務勞務採購",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwODk%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "114SHTS05",
+      "unit_name": "南投縣水里鄉公所",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyMzU%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "「2025水里Fun風趣」風箏嘉年華",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyMzU%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "11419",
+      "unit_name": "新北市立尖山國民中學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwMTc%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114年非山非市設施設備計畫案-表藝教室修繕工程",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwMTc%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "1141003",
+      "unit_name": "新北市三峽區大埔國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyMDg%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "新北市三峽區大埔國小朝陽樓老舊廁所改善工程委託技術服務採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyMDg%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "nehs11427",
+      "unit_name": "國立中科實驗高級中學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyNTE%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114學年度雙語部G7-G12校外教學參觀活動勞務採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyNTE%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "114-07B",
+      "unit_name": "國立臺東女子高級中學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2NzA%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "相機及鏡頭",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2NzA%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "114-06B",
+      "unit_name": "國立臺東女子高級中學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2NzY%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "雷射切割機含水洗機",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2NzY%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "Liren1140925",
+      "unit_name": "臺南市北區立人國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE1OTk%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "臺南市北區立人國小114年度繪本及翻翻書編輯製作勞務採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE1OTk%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "1140731T",
+      "unit_name": "花蓮縣吉安鄉公所",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2OTA%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "115年編印鄉務期刊採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2OTA%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "SM114G034",
+      "unit_name": "農業部農田水利署",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyNzk%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114年度諮議會委員國內考察活動",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyNzk%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "1141001",
+      "unit_name": "臺中市大里區立新國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwMjY%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114學年1-5年級戶外教育勞務採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwMjY%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "114008",
+      "unit_name": "臺中市立新光國民中學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwNDE%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "臺中市立新光國民中學114學年度三年級畢業紀念冊採購",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwNDE%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "e11403",
+      "unit_name": "桃園市龜山區公所",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIxMzY%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "龜山區公所1樓會議室設備等更新",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIxMzY%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "krjh-114-0919",
+      "unit_name": "臺中市立光榮國民中學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIxOTM%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114學年度七年級戶外教育活動",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIxOTM%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "114411A004",
+      "unit_name": "農業部林業及自然保育署南投分署",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyNjM%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "埔里工作站宿舍整修工程",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyNjM%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "114004",
+      "unit_name": "苗栗縣泰安鄉象鼻國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwMzU%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "109年度一般性補助款指定辦理國民中小學老舊校舍整建工程-公共藝術",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwMzU%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "PF14651P158",
+      "unit_name": "國防部海軍司令部",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyNjQ%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "餐桌椅乙項",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyNjQ%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "stgs1141002",
+      "unit_name": "臺中市大甲區順天國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzNzE%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "順天國小114學年度戶外教育採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzNzE%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "TOFFIS001",
+      "unit_name": "財團法人臺灣海洋保育與漁業永續基金會",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTI0MzQ%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114年度資訊安全管理系統（ISMS）委外服務案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTI0MzQ%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "1140925",
+      "unit_name": "高雄市三民區河堤國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTI0NzU%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114學年度6年級戶外教育勞務採購",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTI0NzU%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "whes1140808-1",
+      "unit_name": "臺南市歸仁區文化國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2NDc%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114年度臺南市文化國小羽球場地地坪改善工程",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2NDc%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "11411",
+      "unit_name": "臺中市豐原區豐原國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE4NDY%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "（11411）臺中市豐原區豐原國民小學辦理「114學年度學生戶外教育校外參觀教學活動」採購招標",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE4NDY%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "FTES1141001",
+      "unit_name": "屏東縣內埔鄉豐田國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyMzE%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114學年度全校戶外教育活動",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyMzE%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "NPM114120",
+      "unit_name": "國立故宮博物院",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE4Mjc%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114年故宮紀念明信片印製案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE4Mjc%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "C114003",
+      "unit_name": "雲林縣虎尾鎮虎尾國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzODY%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "雲林縣虎尾國民小學114學年度六年級戶外教育活動",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzODY%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "11417",
+      "unit_name": "嘉義縣朴子市公所",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5OTk%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114年朴子市風災廢棄物緊急委託破碎載運",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5OTk%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "1140930",
+      "unit_name": "臺南市安平區安平國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzODA%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "臺南市安平區安平國小承辦「114年全國中小學客家藝文競賽南區初賽-場地布置暨活動攝錄影、成果隨身碟及專輯製作」勞務採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzODA%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "KLCIVS1140926",
+      "unit_name": "國立基隆高級商工職業學校",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2MDU%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114年度基層運動選手訓練站改善訓練環境",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2MDU%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "Nsps114Y14",
+      "unit_name": "嘉義縣太保市南新國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2MzY%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "嘉義縣南新國小第二棟教學大樓東側老舊廁所整修工程規劃設計監造技術服務",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2MzY%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "11429",
+      "unit_name": "臺中市南屯區公所",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwNjQ%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "臺中市南屯區114年度寶山里九九重陽敬老餐會活動勞務採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwNjQ%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "zxes1140919",
+      "unit_name": "臺中市西區忠信國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2NzI%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114學年度忠信國小戶外教育活動",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2NzI%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "C114015",
+      "unit_name": "高雄市立海青高級工商職業學校",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyMjY%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "電子材料類實習材料1批",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIyMjY%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "TNHP1148040",
+      "unit_name": "衛生福利部臺南醫院",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2MzQ%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "『葉立群醫師醫療服務』採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2MzQ%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "1121006A2-2",
+      "unit_name": "新北市新莊區公所",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5MDE%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "113年度新北市新莊區公園廣場等流動廁所租賃及維護工作(開口契約)第2次契約變更後續擴充",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5MDE%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "hj114016",
+      "unit_name": "高雄市立後勁國民中學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzNTI%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114年第一棟廁所整修工程委託規劃設計暨監造技術服務",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzNTI%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "wpes1141008",
+      "unit_name": "臺中市外埔區外埔國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzNTY%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114學年度戶外教育委外服務採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzNTY%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "ttps1140923",
+      "unit_name": "嘉義縣朴子市大同國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE1OTM%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "嘉義縣大同國小力行B棟廁所整修工程委託設計監造服務",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE1OTM%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "114143",
+      "unit_name": "臺灣臺中地方法院",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2MzM%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "臺灣臺中地方法院114年度法警制服乙批財物採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2MzM%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "1140911",
+      "unit_name": "臺中市沙鹿區鹿峰國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE3ODk%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "中市沙鹿區鹿峰國小學114學年度戶外游泳教學委託服務採購",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE3ODk%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "11403146005F",
+      "unit_name": "南投縣國姓鄉南港國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE1NzM%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "南投縣南港國小「114年度教育部補助偏遠地區學校及非山非市學校(非原住民學校)教育設施設備計畫」_教學設施設備採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE1NzM%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "11430",
+      "unit_name": "臺中市南屯區公所",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIxMTk%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "臺中市南屯區114年度文山里九九重陽敬老餐會活動勞務採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIxMTk%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "FTES1141002",
+      "unit_name": "屏東縣內埔鄉豐田國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzNDM%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114學年度六年級戶外教育活動",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzNDM%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "hlps1141001",
+      "unit_name": "新竹縣竹北市興隆國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5OTQ%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "新竹縣竹北市興隆國小114年度音樂教室可折疊移動課桌椅採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5OTQ%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "1140925",
+      "unit_name": "國軍退除役官兵輔導委員會白河榮譽國民之家",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE4Mjg%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114年白河榮家瓦斯熱水鍋爐汰舊換新",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE4Mjg%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "kfjh1140009",
+      "unit_name": "花蓮縣立國風國民中學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5MjA%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "國風國中114年度七年級學生校外教學活動採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5MjA%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "11429",
+      "unit_name": "桃園市立永豐高級中等學校",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzMjk%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "教育部體育署114年度基層運動選手訓練站器材採購",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzMjk%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "114153",
+      "unit_name": "臺灣臺中地方法院",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2Mjc%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "臺灣臺中地方法院汰換法庭及辦公室緊急發報系統財物採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2Mjc%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "114-1-008-1",
+      "unit_name": "新竹市東區高峰國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwNTg%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "高峰國小校門顯示器改善及新設高峰館顯示器",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwNTg%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "1140005862",
+      "unit_name": "原住民族委員會原住民族文化發展中心",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5NDk%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "臺灣原住民族文化園區導覽手冊設計規劃及印製勞務採購案",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5NDk%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "SL14005",
+      "unit_name": "財政部關務署高雄關",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwMzM%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "大港計畫70-1貨櫃場、私貨倉庫門式輻射偵測器(RPM)無線電通訊設備 遷移安裝及固定式爬梯設置",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwMzM%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "DH1140925",
+      "unit_name": "臺東縣東河鄉公所",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE3NDg%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114年度施政精進標竿學習縣外觀摩暨城鄉交流活動",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE3NDg%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "SM114G033",
+      "unit_name": "農業部農田水利署",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzNDI%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "115年度本處及各工作站辦公廳舍清潔維護",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzNDI%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "114-03-063-005-F",
+      "unit_name": "南投縣埔里鎮溪南國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2NjY%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "南投縣溪南國小「114年度校園樹木修剪移除工程」採購",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE2NjY%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "1140926",
+      "unit_name": "嘉義縣竹崎鄉沙坑國民小學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5NTI%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114年偏遠地區學校設施設備工程",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE5NTI%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "114073002",
+      "unit_name": "屏東縣內埔鄉公所",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzMjQ%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "114-內埔鄉黎明村遼北路64巷農路改善工程",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzMjQ%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "C114-21",
+      "unit_name": "衛生福利部基隆醫院",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE1ODU%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "神經血管檢查耗材一批",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE1ODU%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "3170",
+      "unit_name": "高雄市政府社會局",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE3MzQ%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "高雄市鼓山區中山國小舊校區信義樓招牌、抽水馬達、窗戶更新等財物採購第3次變更契約",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTE3MzQ%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "FB25082091",
+      "unit_name": "國立臺灣大學醫學院附設醫院新竹臺大分院",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwMTQ%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "竹北院區5F病理部實驗室自動門增設",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwMTQ%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "EL114047",
+      "unit_name": "彰化縣二林鎮公所",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzNjY%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "二林鎮豐田里及中西里欄杆修繕及設置工程",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIzNjY%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "114008",
+      "unit_name": "高雄市立獅甲國民中學",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIxNzg%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "獅甲非營利幼兒園幼教地板鋪設工程",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIxNzg%3D"
+    },
+    {
+      "date": "20251013",
+      "unit_id": "",
+      "job_number": "11416",
+      "unit_name": "嘉義縣朴子市公所",
+      "place": "",
+      "region": "其他",
+      "price": 0.0,
+      "url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwMTM%3D",
+      "brief": {
+        "type": "決標公告",
+        "raw_type": "決標公告(不刊公報)",
+        "title": "嘉義縣朴子市藝術公園災後環境樹木清運及復原工作",
+        "summary": "[採購金額級距]公告金額以上未達查核金額"
+      },
+      "tender_api_url": "https://web.pcc.gov.tw/prkms/urlSelector/common/atm?pk=NzA5OTIwMTM%3D"
+    }
+  ]
+}
