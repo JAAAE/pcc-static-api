@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-07T07:37:08+08:00",
-  "total_dates": 366,
+  "generated_at": "2026-12-08T09:51:06+08:00",
+  "total_dates": 367,
   "dates": [
+    {
+      "date": "20261208",
+      "total": 714,
+      "source": "pcc_direct",
+      "url": "api/listbydate/20261208.json"
+    },
     {
       "date": "20261207",
       "total": 720,
