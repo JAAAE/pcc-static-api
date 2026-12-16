@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-15T17:59:16+08:00",
-  "total_dates": 372,
-  "total_records": 194525,
+  "generated_at": "2026-12-16T13:52:33+08:00",
+  "total_dates": 373,
+  "total_records": 195546,
   "min_date": "20250714",
-  "max_date": "20261215",
+  "max_date": "20261216",
   "by_region": [
     {
       "region": "其他",
-      "count": 194525,
+      "count": 195546,
       "total_price": 0.0
     }
   ]
